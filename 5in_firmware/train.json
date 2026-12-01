@@ -1,0 +1,7 @@
+{
+    "version":  "1.4.1",
+    "file":  "train.bin",
+    "size":  1319600,
+    "md5":  "8b42708d096f07a20ea69fb522988140",
+    "platform":  "5in-esp32s3"
+}
