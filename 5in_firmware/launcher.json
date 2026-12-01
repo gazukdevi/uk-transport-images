@@ -1,7 +1,7 @@
 {
-    "version":  "1.1",
+    "version":  "1.4",
     "file":  "launcher.bin",
-    "size":  1451104,
-    "md5":  "1c8a864b72c21c4675166f54bcaeb04e",
+    "size":  1452752,
+    "md5":  "cdcd713e32975e49a41e89f1be1d82de",
     "platform":  "5in-esp32s3"
 }

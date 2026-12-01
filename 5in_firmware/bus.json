@@ -1,7 +1,7 @@
 {
-    "version":  "1.4.1",
+    "version":  "1.4.2",
     "file":  "bus.bin",
-    "size":  1374832,
-    "md5":  "a15d3a0b1aab3311be56a9c05826677e",
+    "size":  1377376,
+    "md5":  "dc50b8fedfa4e3c7f1af1b1aedff4d3f",
     "platform":  "5in-esp32s3"
 }
