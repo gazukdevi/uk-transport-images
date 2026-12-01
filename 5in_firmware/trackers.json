@@ -1,23 +1,23 @@
 {
     "aircraft":  {
-                     "version":  "1.4.6",
+                     "version":  "1.4.7",
                      "file":  "aircraft.bin",
-                     "size":  1362688,
-                     "md5":  "0e3af8844e42cd2bb7725dedf80177ec",
+                     "size":  1362800,
+                     "md5":  "bab5ed68c3274056d1348a3a1494d129",
                      "platform":  "5in-esp32s3"
                  },
     "bus":  {
-                "version":  "1.4.2",
+                "version":  "1.4.3",
                 "file":  "bus.bin",
-                "size":  1377376,
-                "md5":  "dc50b8fedfa4e3c7f1af1b1aedff4d3f",
+                "size":  1377424,
+                "md5":  "769cc6dfa348caba8864d14fafb947c5",
                 "platform":  "5in-esp32s3"
             },
     "launcher":  {
-                     "version":  "1.4",
+                     "version":  "1.5",
                      "file":  "launcher.bin",
-                     "size":  1452752,
-                     "md5":  "cdcd713e32975e49a41e89f1be1d82de",
+                     "size":  1453136,
+                     "md5":  "ef7618481f04281aa96349c2dd383bd1",
                      "platform":  "5in-esp32s3"
                  },
     "launcher_updater":  {
@@ -28,10 +28,10 @@
                              "platform":  "5in-esp32s3"
                          },
     "train":  {
-                  "version":  "1.4.2",
+                  "version":  "1.4.3",
                   "file":  "train.bin",
-                  "size":  1321968,
-                  "md5":  "c5344dd65cc12b8a89da44b33132cba2",
+                  "size":  1322032,
+                  "md5":  "1148ac446d33499de474d4eefbb3f17a",
                   "platform":  "5in-esp32s3"
               }
 }
