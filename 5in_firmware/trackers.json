@@ -1,9 +1,9 @@
 {
     "aircraft":  {
-                     "version":  "1.4.7",
+                     "version":  "1.5",
                      "file":  "aircraft.bin",
-                     "size":  1362800,
-                     "md5":  "bab5ed68c3274056d1348a3a1494d129",
+                     "size":  1362768,
+                     "md5":  "4f8f1ef7089af2e3fa9e0c4d3e0b2a00",
                      "platform":  "5in-esp32s3"
                  },
     "bus":  {
