@@ -1,0 +1,16 @@
+{
+  "files": {
+    "christmas.raw": {
+      "size": 307200,
+      "md5": "8b4f74ee587c6ec72f4d54147ec907e0"
+    },
+    "birthday.raw": {
+      "size": 307200,
+      "md5": "b94eb5aa3157ed5aa5b327e86ecea2fb"
+    },
+    "newyear.raw": {
+      "size": 307200,
+      "md5": "4a53f0be54b8630099cf00cf4132feba"
+    }
+  }
+}
